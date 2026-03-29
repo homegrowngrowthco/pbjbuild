@@ -1,0 +1,7 @@
+python-dotenv
+postgrest
+supabase
+numpy
+pandas
+requests
+streamlit
